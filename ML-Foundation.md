@@ -5,14 +5,13 @@
 
 # Types of “Learning”
 * **Supervised Learning**
-In supervised learning, we are given a data set and already know what our correct output should look like, having the idea that there is a relationship between the input and the output.
+In supervised learning, we are given a data set and already know what our correct output should look like, having the idea that there is a relationship between the input and the output. Supervised learning problems are categorized into "regression" and "classification" problems. 
 
-Supervised learning problems are categorized into "regression" and "classification" problems. In a regression problem, we are trying to predict results within a continuous output, meaning that we are trying to map input variables to some continuous function. In a classification problem, we are instead trying to predict results in a discrete output. In other words, we are trying to map input variables into discrete categories.
-  * **Regression** is a statistical method that determines the relationship between the independent variables (the data you already have) and the dependent variable whose value you’re looking to predict).
-  * **Classification**. Identifying which category an entity belongs to out of a given set of categories.
+  * In a **regression** problem, we are trying to predict results within a continuous output, meaning that we are trying to map input variables to some continuous function. 
+  * In a **classification** problem, we are instead trying to predict results in a discrete output. In other words, we are trying to map input variables into discrete categories.
 
 * **Unsupervised Learning**
-In unsupervised learning the algorithm tries to identify patterns in the data without the need to tag the data set with the desired outcome. The data is “unlabeled” — it just “is”, without any meaningful label attached to it. A few classic problems solved through unsupervised learning methods are: 
+Unsupervised learning allows us to approach problems with little or no idea what our results should look like. We can derive structure from data where we don't necessarily know the effect of the variables. We can derive this structure by clustering the data based on relationships among the variables in the data. With unsupervised learning there is no feedback based on the prediction results. A few classic problems solved through unsupervised learning methods are: 
   * **Clustering**. Given a certain similarity criteria, find which items are more similar to one another.
   * **Association**. Categorize objects into buckets based on some relationship, so that the presence of one object in a bucket predicts the presence of another. For example, the “people who bought… also bought…” recommendation problem
   * **Anomaly detection**. Identifying unexpected patterns in data that need to be flagged and handled. Standard applications are fraud detection and health monitoring for complex systems.
