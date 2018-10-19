@@ -21,3 +21,6 @@ This is a hybrid between supervised and unsupervised learning, where the algorit
 
 * **Reinforcement Learning**
 Here the algorithm starts with a limited set of data and learns as it gets more feedback about its predictions over time.
+
+# Cost Function
+We can measure the accuracy of our hypothesis function by using a cost function. This takes an average difference (actually a fancier version of an average) of all the results of the hypothesis with inputs from x's and the actual output y's.
